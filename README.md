@@ -44,7 +44,6 @@ Texto aqui.
     align="left" 
     alt="GitHub Stats" 
     height="200" 
-    width= "500"
     style="padding-right: 10px;"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fide-l1s&theme=solarized-light&custom_title=Tecnologias&langs_count=2" 
   />
