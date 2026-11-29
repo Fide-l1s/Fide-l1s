@@ -1,10 +1,10 @@
 # ⭐ Pedro Fidelis
 
-**`Dev em formação - IFCE 2/6`**
+**`Desenvolvedor em formação - IFCE 2/6`**
 
 Texto aqui.
 
-***
+---
 
 ### 📒 - Linguagens:
 
