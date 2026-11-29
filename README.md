@@ -1,6 +1,6 @@
 # ⭐ Pedro Fidelis
 
-**`IFCE - Informática 2/6`**
+**`Dev em formação - IFCE 2/6`**
 
 Texto aqui.
 
